@@ -27,3 +27,13 @@ kratak opis promjena koje ste unijeli u svoj kod.
 12.Čemu služi commit poruka i kako treba izgledati?
 služi kao kratak. Svaki put kada "spremite" (commitirate) skup promjena u povijest projekta, prilažete poruku koja objašnjava što ste promijenili i zašto.
 13.Kako možeš vidjeti koje si promjene napravio u pojedinoj datotetci?
+
+
+
+
+
+#Ivan_curic_vjezba_dva
+1.Koristimo za izolaciju novih značajki, ispravaka gresaka od glavne razvojne linij(main brancha).
+2.kako bi se osigurala stabilnost i kvaliteta glvanog koda
+3.Naučio sam važnost suradnje, kvalitete koda i timskog rada
+4.Kako bi bile dostupne timu i podvrgnute procesu pregleda
